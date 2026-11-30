@@ -1,4 +1,4 @@
-const CACHE = "exp-note-v4.6.4";
+const CACHE = "exp-note-v4.7.0";
 const ASSETS = [
   "./index.html",
   "./app.html",
